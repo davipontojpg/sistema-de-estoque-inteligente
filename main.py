@@ -34,7 +34,7 @@ while run == True:
     try:
         option = int(input("Selecione uma opção: "))
     except ValueError:
-        print("Escolha um NÚMERO entre 1 a 3")
+        print("Escolha um NÚMERO entre 1 a 6")
         continue
 
     if option == 1:
@@ -124,7 +124,7 @@ while run == True:
             dia_futuro = np.array([[37]])
             previsao = modelo.predict(dia_futuro)
             
-            print(f"\n🤖 PREVISÃO DA IA:")
+            print(f"\nPrevisão de estoque:")
             print(f"Baseado no histórico simulado, daqui a 7 dias você terá aprox. {int(previsao[0])} unidades.")
 
             plt.figure(figsize=(10, 5))
